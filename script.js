@@ -391,7 +391,7 @@ document.addEventListener('DOMContentLoaded', () => {
         }
         if (popupZoomBtn) {
             popupZoomBtn.addEventListener('click', () => {
-                const src = popupImg ? popupImg.src : 'images/ismat.jpeg';
+                const src = popupImg ? popupImg.src : 'images/admission2027.jpg';
                 openPosterZoom(src);
             });
         }
